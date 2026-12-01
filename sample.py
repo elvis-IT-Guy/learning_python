@@ -8,5 +8,4 @@ print(age)
 type_of_fruits = "Pawpaw, Pineapple, Oranges, Mangoes"
 print(type_of_fruits)
 
-print(f"The first {animal} to die at the hands of the chef was {age} years old. 
-And having multiple {type_of_fruits}.")
+print(f"The first {animal} to die at the hands of the chef was {age} years old. And having multiple {type_of_fruits}.")
