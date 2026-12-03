@@ -13,3 +13,12 @@ I corrected and ensured the code was on one line.
 It turns out that manually breaking lines changes returns syntax error.
 """
 print(f"The first {animal} to die at the hands of the chef was {age} years old. And having multiple {type_of_fruits}.")
+
+#I don't plan to do much today and am felling dizzy
+ #Learnt loops and testing the use of a for loop
+ 
+ different_fruits = ["Watermelon", "Mango", "Pineapple", "Guava"] #this is just an array to call the loop from
+ 
+ 
+ for fruit of different_fruits:
+ print("f I like fruit")
