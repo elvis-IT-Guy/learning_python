@@ -21,3 +21,8 @@ different_fruits = ["Watermelon", "Mango", "Pineapple", "Guava"]
   
 for fruit in different_fruits:
     print(fruit)
+
+novel_genre = ["Fiction", "Action", "Harem", "System", "Dungen", "Martial Arts", "Gaming"]
+
+for novel in novel_genre:
+    print(novel)
