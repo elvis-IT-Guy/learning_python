@@ -16,9 +16,8 @@ print(f"The first {animal} to die at the hands of the chef was {age} years old. 
 
 #I don't plan to do much today and am felling dizzy
  #Learnt loops and testing the use of a for loop
- 
- different_fruits = ["Watermelon", "Mango", "Pineapple", "Guava"] #this is just an array to call the loop from
- 
- 
- for fruit of different_fruits:
- print("f I like fruit")
+ #this is just an array to call the loop from
+different_fruits = ["Watermelon", "Mango", "Pineapple", "Guava"]
+  
+for fruit in different_fruits:
+    print(fruit)
